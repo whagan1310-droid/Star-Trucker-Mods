@@ -1,14 +1,15 @@
-Auto-Dock 1.0.10
+Auto-Dock 1.0.11
 Author: GAM3RGOON
 Game: Star Trucker 1.76.0.0
 Requires: MelonLoader 0.7.5
+Nexus: https://www.nexusmods.com/startrucker/mods/30
 
 INSTALL
 1. Install MelonLoader 0.7.5 for Star Trucker if it is not already installed.
 2. Copy Mods\AutoDock.dll into:
    Star Trucker\Mods\
 3. Launch the game. MelonLoader should log:
-   Auto-Dock 1.0.10 loaded.
+   Auto-Dock 1.0.11 loaded.
 
 HOW TO USE
 1. Load a new game or a saved game.

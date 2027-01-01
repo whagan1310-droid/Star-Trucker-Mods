@@ -7,7 +7,7 @@ public class AutoDockMod : MelonMod
     public override void OnInitializeMelon()
     {
         ModConfig.Init();
-        LoggerInstance.Msg("Auto-Dock 1.0.10 loaded. Get close to an open dock, then Confirm or press " + ModConfig.ActivateKeyCode + ".");
+        LoggerInstance.Msg("Auto-Dock 1.0.11 loaded. Get close to an open dock, then Confirm or press " + ModConfig.ActivateKeyCode + ".");
         LoggerInstance.Msg(ModConfig.VanillaRules
             ? "Auto-Dock is using vanilla CB / Docking Computer rules."
             : "Auto-Dock is in free mode. Set UseVanillaRules = true in UserData/AutoDock.cfg to keep vanilla unlocks and fees.");

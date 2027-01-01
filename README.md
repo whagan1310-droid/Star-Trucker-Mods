@@ -12,7 +12,7 @@ Platform: PC / keyboard
 
 | Mod | Version | What it does |
 | --- | --- | --- |
-| [Auto-Dock](Auto-Dock/AutoDock/README.txt) | 1.0.10 | Helps line up and dock the truck |
+| [Auto-Dock](Auto-Dock/AutoDock/README.txt) | 1.0.11 | Helps line up and dock the truck. [Nexus](https://www.nexusmods.com/startrucker/mods/30) |
 | [Cab Custom'z](Cab-Custom'z/CabCustomz/README.txt) | 1.0.22 | Adds Star Strips and cab art |
 | [Developer Mode](DeveloperMode/README.txt) | 1.2.4 | In-game developer tools. [Nexus](https://www.nexusmods.com/startrucker/mods/28) |
 | [G3G-Mod-Manager](G3G-Mod-Manager/README.txt) | 1.0.2 | In-game mod manager. [Nexus](https://www.nexusmods.com/startrucker/mods/27) |

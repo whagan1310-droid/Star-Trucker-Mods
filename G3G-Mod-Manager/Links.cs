@@ -22,6 +22,8 @@ internal static class Links
         ["Developer Mode"] = Nexus + "28",
         ["TripCruseControl"] = Nexus + "29",
         ["Trip-Cruse-Control"] = Nexus + "29",
+        ["AutoDock"] = Nexus + "30",
+        ["Auto-Dock"] = Nexus + "30",
     };
 
     private static Dictionary<string, string> _saved;
