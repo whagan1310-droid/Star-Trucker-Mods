@@ -1,0 +1,85 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <AssemblyName>CabCustomz</AssemblyName>
+    <RootNamespace>CabCustomz</RootNamespace>
+    <GameDir Condition="'$(GameDir)' == ''">E:\SteamLibrary\steamapps\common\Star Trucker</GameDir>
+    <MelonDir>$(GameDir)\MelonLoader</MelonDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="MelonLoader">
+      <HintPath>$(MelonDir)\net6\MelonLoader.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(MelonDir)\net6\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Il2CppInterop.Runtime">
+      <HintPath>$(MelonDir)\net6\Il2CppInterop.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>$(MelonDir)\Il2CppAssemblies\Il2Cppmscorlib.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Il2CppSystem">
+      <HintPath>$(MelonDir)\Il2CppAssemblies\Il2CppSystem.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(MelonDir)\Il2CppAssemblies\Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(MelonDir)\Il2CppAssemblies\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(MelonDir)\Il2CppAssemblies\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule">
+      <HintPath>$(MelonDir)\Il2CppAssemblies\UnityEngine.ImageConversionModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>$(MelonDir)\Il2CppAssemblies\Unity.TextMeshPro.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>$(MelonDir)\Il2CppAssemblies\UnityEngine.UI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>$(MelonDir)\Il2CppAssemblies\UnityEngine.UIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\THE_CAPN_Atlas.png" />
+    <EmbeddedResource Include="Assets\THE_CAPN_Thumbnail.png" />
+    <EmbeddedResource Include="Assets\THE_CAPN_MY_CAPN_Atlas.png" />
+    <EmbeddedResource Include="Assets\THE_CAPN_MY_CAPN_Thumbnail.png" />
+    <EmbeddedResource Include="Assets\G_3_G_Atlas.png" />
+    <EmbeddedResource Include="Assets\G_3_G_Thumbnail.png" />
+    <None Include="Assets\strips.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Assets\liveries.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Assets\strips\*.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Assets\THE_CAPN_Atlas.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Assets\THE_CAPN_Thumbnail.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Assets\THE_CAPN_MY_CAPN_Atlas.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Assets\THE_CAPN_MY_CAPN_Thumbnail.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Assets\G_3_G_Atlas.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Assets\G_3_G_Thumbnail.png" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

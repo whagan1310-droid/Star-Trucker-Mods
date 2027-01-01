@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+__pycache__/
+*.user
+*.suo
+*.dll
+*.pdb
+*.zip
+*.deps.json
+Screenshot *.png
+artifacts/

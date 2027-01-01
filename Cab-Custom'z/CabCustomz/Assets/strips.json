@@ -1,0 +1,28 @@
+{
+  "strips": [
+    {
+      "id": "THE_CAPN",
+      "displayName": "THE CAPN",
+      "description": "Cab Custom'z windscreen strip with the Capn skull and wordmark.",
+      "atlas": "strips/THE_CAPN_Atlas.png",
+      "thumbnail": "strips/THE_CAPN_Thumbnail.png",
+      "sortOrder": 399
+    },
+    {
+      "id": "THE_CAPN_MY_CAPN",
+      "displayName": "THE-CAPN-MY-CAPN",
+      "description": "Cab Custom'z windscreen strip with the Capn skull, wordmark, and capn4 icon in the center.",
+      "atlas": "strips/THE_CAPN_MY_CAPN_Atlas.png",
+      "thumbnail": "strips/THE_CAPN_MY_CAPN_Thumbnail.png",
+      "sortOrder": 400
+    },
+    {
+      "id": "G_3_G",
+      "displayName": "G-3-G",
+      "description": "Cab Custom'z windscreen strip with G-3-G art in the center and Monster & Monster plus Gam3rGoon on the side windows.",
+      "atlas": "strips/G_3_G_Atlas.png",
+      "thumbnail": "strips/G_3_G_Thumbnail.png",
+      "sortOrder": 401
+    }
+  ]
+}
