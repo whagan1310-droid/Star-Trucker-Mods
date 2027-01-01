@@ -1,0 +1,61 @@
+name: Publish Star Trucker MP ReBorn to Nexus
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Star Trucker MP ReBorn version to upload
+        required: true
+        default: "1.0.1"
+      release_tag:
+        description: StarTruckMP GitHub release tag that holds StarTruckMP-ReBorn.zip
+        required: true
+        default: "alpha-v21"
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check Nexus upload settings
+        env:
+          NEXUSMODS_API_KEY: ${{ secrets.NEXUSMODS_API_KEY }}
+          NEXUSMODS_FILE_ID: ${{ vars.NEXUSMODS_REBORN_FILE_ID }}
+          NEXUSMODS_MOD_ID: ${{ vars.NEXUSMODS_REBORN_MOD_ID }}
+        run: |
+          if [ -z "$NEXUSMODS_API_KEY" ]; then
+            echo "Add the GitHub secret NEXUSMODS_API_KEY from https://www.nexusmods.com/settings/api-keys"
+            exit 1
+          fi
+          if [ -z "$NEXUSMODS_FILE_ID" ]; then
+            echo "Add the GitHub variable NEXUSMODS_REBORN_FILE_ID from the Nexus Files tab, Advanced view."
+            exit 1
+          fi
+          if [ -z "$NEXUSMODS_MOD_ID" ]; then
+            echo "Add the GitHub variable NEXUSMODS_REBORN_MOD_ID with the Unique Mod ID from the Nexus Files tab."
+            exit 1
+          fi
+
+      - name: Download StarTruckMP-ReBorn.zip
+        run: |
+          TAG="${{ github.event.inputs.release_tag }}"
+          curl -fsSL -o StarTruckMP-ReBorn.zip "https://github.com/whagan1310-droid/StarTruckMP/releases/download/${TAG}/StarTruckMP-ReBorn.zip"
+          test -f StarTruckMP-ReBorn.zip
+
+      - name: Upload the new version to Nexus mod 32
+        uses: Nexus-Mods/upload-action@v1.0.0-beta.11
+        with:
+          api_key: ${{ secrets.NEXUSMODS_API_KEY }}
+          file_id: ${{ vars.NEXUSMODS_REBORN_FILE_ID }}
+          filename: StarTruckMP-ReBorn.zip
+          version: ${{ github.event.inputs.version }}
+          display_name: Star Trucker MP ReBorn
+          description: Star Trucker MP ReBorn ${{ github.event.inputs.version }}
+          category: main
+          archive_existing_version: true
+          primary_mod_manager_download: true
+          allow_mod_manager_download: true
+          update_mod_version: true
+          mod_id: ${{ vars.NEXUSMODS_REBORN_MOD_ID }}
+          changelog: Star Trucker MP ReBorn ${{ github.event.inputs.version }}
