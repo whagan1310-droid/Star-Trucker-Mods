@@ -1,7 +1,8 @@
-Star-CB 1.0.0
+Star-CB 1.0.1
 Author: GAM3RGOON
 Game: Star Trucker 1.76.0.0
 Requires: MelonLoader 0.7.5
+Nexus: https://www.nexusmods.com/startrucker/mods/33
 
 Quick CB mic pickup. Grab or hang up the mic with one key, without looking up
 at the radio. Reply choices stay on screen while the mic is held.
@@ -11,7 +12,7 @@ INSTALL
 2. Copy Mods\StarCB.dll into:
    Star Trucker\Mods\
 3. Launch the game. MelonLoader should log:
-   Star-CB 1.0.0 by GAM3RGOON loaded.
+   Star-CB 1.0.1 by GAM3RGOON loaded.
 
 HOW TO USE
 1. Sit in the driver seat.

@@ -7,7 +7,7 @@ public class StarCBMod : MelonMod
     public override void OnInitializeMelon()
     {
         ModConfig.Init();
-        LoggerInstance.Msg("Star-CB 1.0.0 by GAM3RGOON loaded.");
+        LoggerInstance.Msg("Star-CB 1.0.1 by GAM3RGOON loaded.");
         LoggerInstance.Msg("Press " + ModConfig.MicKeyCode + " in the seat to grab or hang up the CB mic. Reply choices stay on screen while the mic is held.");
     }
 

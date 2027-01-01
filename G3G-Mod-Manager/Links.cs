@@ -24,6 +24,10 @@ internal static class Links
         ["Trip-Cruse-Control"] = Nexus + "29",
         ["AutoDock"] = Nexus + "30",
         ["Auto-Dock"] = Nexus + "30",
+        ["StarCB"] = Nexus + "33",
+        ["Star-CB"] = Nexus + "33",
+        ["StarTruckMP.Client"] = Nexus + "32",
+        ["Star Trucker MP ReBorn"] = Nexus + "32",
     };
 
     private static Dictionary<string, string> _saved;
