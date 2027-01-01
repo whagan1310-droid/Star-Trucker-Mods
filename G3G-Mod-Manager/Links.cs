@@ -20,6 +20,8 @@ internal static class Links
         ["G3G-Mod-Manager"] = Nexus + "27",
         ["DeveloperMode"] = Nexus + "28",
         ["Developer Mode"] = Nexus + "28",
+        ["TripCruseControl"] = Nexus + "29",
+        ["Trip-Cruse-Control"] = Nexus + "29",
     };
 
     private static Dictionary<string, string> _saved;

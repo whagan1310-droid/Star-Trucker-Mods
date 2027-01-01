@@ -19,7 +19,7 @@ Platform: PC / keyboard
 | [StarBoards](StarBoards/README.txt) | 1.0.1 | Custom billboards |
 | [Star-Cab-Master](Star-Cab-Master/README.txt) | 1.0.0 | Cab climate, dock recovery, and related cab tools |
 | [Star-CB](Star-CB/README.txt) | 1.0.0 | Quick CB mic pickup |
-| [Trip-Cruse-Control](Trip-Cruse-Control/README.txt) | 2.4.7 | Trip cruise and driving assist |
+| [Trip-Cruse-Control](Trip-Cruse-Control/README.txt) | 2.4.8 | Trip cruise and driving assist. [Nexus](https://www.nexusmods.com/startrucker/mods/29) |
 | [What-LogBook](What-LogBook/README.txt) | 1.0.4 | Log book overlay |
 
 Each mod folder has its own `README.txt` with use steps.

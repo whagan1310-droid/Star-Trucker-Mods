@@ -11,7 +11,7 @@ public class TripCruseControlMod : MelonMod
     public override void OnInitializeMelon()
     {
         ModConfig.Init();
-        LoggerInstance.Msg("Trip-Cruse-Control 2.4.7 loaded. Press " + ModConfig.ActivateKeyCode + " to plan, pause, or resume a trip. " + ModConfig.HudOptionsKey.Value + " opens HUD options. " + ModConfig.DebugKey.Value + " toggles the debug panel.");
+        LoggerInstance.Msg("Trip-Cruse-Control 2.4.8 loaded. Press " + ModConfig.ActivateKeyCode + " to plan, pause, or resume a trip. " + ModConfig.HudOptionsKey.Value + " opens HUD options. " + ModConfig.DebugKey.Value + " toggles the debug panel.");
         LoggerInstance.Msg("Fee: " + ModConfig.FeeLabel + ". Edit UserData/TripCruseControl.cfg to change it.");
     }
 

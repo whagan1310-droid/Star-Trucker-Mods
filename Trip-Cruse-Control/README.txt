@@ -1,7 +1,8 @@
-Trip-Cruse-Control 2.4.7
+Trip-Cruse-Control 2.4.8
 Author: GAM3RGOON
 Game: Star Trucker 1.76.0.0
 Requires: MelonLoader 0.7.5
+Nexus: https://www.nexusmods.com/startrucker/mods/29
 Optional: Auto-Dock 1.0.8 or later, Developer Mode 1.1.0 or later
 
 INSTALL
@@ -9,7 +10,7 @@ INSTALL
 2. Copy Mods\TripCruseControl.dll into:
    Star Trucker\Mods\
 3. Launch the game. MelonLoader should log:
-   Trip-Cruse-Control 2.4.7 loaded.
+   Trip-Cruse-Control 2.4.8 loaded.
 
 HOW TO USE
 1. Accept a standard freight job and undock. The trip planner opens once you are in the seat.
