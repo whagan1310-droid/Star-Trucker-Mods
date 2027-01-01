@@ -16,6 +16,8 @@ internal static class Links
         ["UnbreakableUpgrades"] = Nexus + "19",
         ["IncreasedCabinWeight"] = Nexus + "21",
         ["StarTruckerJobFix"] = Nexus + "22",
+        ["G3GModManager"] = Nexus + "27",
+        ["G3G-Mod-Manager"] = Nexus + "27",
     };
 
     private static Dictionary<string, string> _saved;

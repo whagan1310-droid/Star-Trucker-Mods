@@ -1,7 +1,8 @@
-G3G-Mod-Manager 1.0.1
+G3G-Mod-Manager 1.0.2
 Author: GAM3RGOON
 Game: Star Trucker 1.76.0.0
 Requires: MelonLoader 0.7.5
+Nexus: https://www.nexusmods.com/startrucker/mods/27
 
 An in-game mod manager. Turn mods on and off, edit their settings and hotkeys,
 open their Nexus pages, and check the log.
@@ -11,7 +12,7 @@ INSTALL
 2. Copy Mods\G3GModManager.dll into:
    Star Trucker\Mods\
 3. Launch the game. MelonLoader should log:
-   G3G-Mod-Manager 1.0.1 by GAM3RGOON loaded.
+   G3G-Mod-Manager 1.0.2 by GAM3RGOON loaded.
 
 HOW TO USE
 Choose Mods, below New Game, on the main menu. In a save, pause and choose

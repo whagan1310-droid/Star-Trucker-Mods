@@ -12,7 +12,7 @@ public class G3GModManagerMod : MelonMod
     public override void OnInitializeMelon()
     {
         ModConfig.Init();
-        LoggerInstance.Msg("G3G-Mod-Manager 1.0.1 by GAM3RGOON loaded. Choose Mods on the main menu or pause menu to open it.");
+        LoggerInstance.Msg("G3G-Mod-Manager 1.0.2 by GAM3RGOON loaded. Choose Mods on the main menu or pause menu to open it.");
     }
 
     public override void OnUpdate()
