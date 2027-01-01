@@ -18,6 +18,8 @@ internal static class Links
         ["StarTruckerJobFix"] = Nexus + "22",
         ["G3GModManager"] = Nexus + "27",
         ["G3G-Mod-Manager"] = Nexus + "27",
+        ["DeveloperMode"] = Nexus + "28",
+        ["Developer Mode"] = Nexus + "28",
     };
 
     private static Dictionary<string, string> _saved;

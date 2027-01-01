@@ -1,14 +1,15 @@
-Developer Mode 1.2.3
+Developer Mode 1.2.4
 Author: GAM3RGOON
 Game: Star Trucker 1.76.0.0
 Requires: MelonLoader 0.7.5
+Nexus: https://www.nexusmods.com/startrucker/mods/28
 
 INSTALL
 1. Install MelonLoader 0.7.5 for Star Trucker if it is not already installed.
 2. Copy Mods\DeveloperMode.dll into:
    Star Trucker\Mods\
 3. Launch the game. MelonLoader should log:
-   Developer Mode 1.2.3 by GAM3RGOON
+   Developer Mode 1.2.4 by GAM3RGOON
 
 HOTKEY
 - ~ opens and closes the Developer Mode overlay. This is the ` / ~ key, left of 1.

@@ -1,0 +1,80 @@
+name: Publish Developer Mode to Nexus
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Developer Mode version to upload
+        required: true
+        default: "1.2.4"
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check Nexus upload settings
+        env:
+          NEXUSMODS_API_KEY: ${{ secrets.NEXUSMODS_API_KEY }}
+          NEXUSMODS_FILE_ID: ${{ vars.NEXUSMODS_DEVELOPERMODE_FILE_ID }}
+          NEXUSMODS_MOD_ID: ${{ vars.NEXUSMODS_DEVELOPERMODE_MOD_ID }}
+        run: |
+          if [ -z "$NEXUSMODS_API_KEY" ]; then
+            echo "Add the GitHub secret NEXUSMODS_API_KEY from https://www.nexusmods.com/settings/api-keys"
+            exit 1
+          fi
+          if [ -z "$NEXUSMODS_FILE_ID" ]; then
+            echo "Add the GitHub variable NEXUSMODS_DEVELOPERMODE_FILE_ID from the Nexus Files tab, Advanced view."
+            exit 1
+          fi
+          if [ -z "$NEXUSMODS_MOD_ID" ]; then
+            echo "Add the GitHub variable NEXUSMODS_DEVELOPERMODE_MOD_ID with the Unique Mod ID from the Nexus Files tab."
+            exit 1
+          fi
+
+      - name: Resolve version and zip name
+        id: meta
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            VERSION="${{ github.event.inputs.version }}"
+            TAG=""
+          else
+            TAG="${{ github.event.release.tag_name }}"
+            VERSION="${TAG#developermode-v}"
+            VERSION="${VERSION#v}"
+          fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "zip=DeveloperMode-${VERSION}.zip" >> "$GITHUB_OUTPUT"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+
+      - name: Download the Developer Mode zip from the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ZIP="${{ steps.meta.outputs.zip }}"
+          if [ "${{ github.event_name }}" = "release" ]; then
+            gh release download "${{ github.event.release.tag_name }}" --repo "${{ github.repository }}" --pattern "$ZIP"
+          else
+            gh release download --repo "${{ github.repository }}" --pattern "$ZIP"
+          fi
+          test -f "$ZIP"
+
+      - name: Upload the new version to Nexus mod 28
+        uses: Nexus-Mods/upload-action@v1.0.0-beta.11
+        with:
+          api_key: ${{ secrets.NEXUSMODS_API_KEY }}
+          file_id: ${{ vars.NEXUSMODS_DEVELOPERMODE_FILE_ID }}
+          filename: ${{ steps.meta.outputs.zip }}
+          version: ${{ steps.meta.outputs.version }}
+          display_name: Developer Mode
+          description: Developer Mode ${{ steps.meta.outputs.version }}
+          category: main
+          archive_existing_version: true
+          primary_mod_manager_download: true
+          allow_mod_manager_download: true
+          update_mod_version: true
+          mod_id: ${{ vars.NEXUSMODS_DEVELOPERMODE_MOD_ID }}
+          changelog: Developer Mode ${{ steps.meta.outputs.version }}

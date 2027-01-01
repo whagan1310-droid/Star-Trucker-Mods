@@ -8,7 +8,7 @@ public class DeveloperModeMod : MelonMod
     public override void OnInitializeMelon()
     {
         ModConfig.Init();
-        LoggerInstance.Msg("Developer Mode 1.2.3 by GAM3RGOON loaded. Press ~ after a new game or saved game is loaded. Press F5 to quicksave. Esc closes the overlay.");
+        LoggerInstance.Msg("Developer Mode 1.2.4 by GAM3RGOON loaded. Press ~ after a new game or saved game is loaded. Press F5 to quicksave. Esc closes the overlay.");
     }
 
     public override void OnUpdate()
